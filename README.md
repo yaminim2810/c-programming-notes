@@ -1,1 +1,1 @@
-# c-programming-notes
+my-project-notes
